@@ -1,0 +1,31 @@
+animal_type,breed,age,gender,temperature,symptom_appetite_loss,symptom_vomiting,symptom_diarrhea,symptom_nasal_discharge,symptom_coughing,symptom_sneezing,symptom_lethargy,symptom_fever,symptom_lameness,symptom_weight_loss,symptom_hair_loss,symptom_itching,symptom_redness,symptom_swelling,symptom_bleeding,symptom_difficulty_breathing,symptom_difficulty_urinating,symptom_increased_urination,symptom_increased_thirst,disease
+Dog,Labrador,3.5,Male,39.2,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,Canine Parvovirus
+Dog,Golden Retriever,2.5,Female,39.8,0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,1,0,0,0,Kennel Cough
+Dog,Bulldog,5.0,Male,38.3,1,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,Canine Distemper
+Dog,Beagle,4.2,Female,37.9,0,0,0,0,0,0,1,0,1,0,0,0,0,1,0,0,0,0,0,Heartworm Disease
+Dog,German Shepherd,3.1,Male,40.1,1,1,1,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,Leptospirosis
+Cat,Siamese,2.1,Female,38.9,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,Feline Calicivirus
+Cat,Persian,6.8,Female,40.0,1,1,0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,Feline Leukemia
+Cat,Maine Coon,3.3,Male,39.7,1,0,1,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,Feline Infectious Peritonitis
+Cat,Ragdoll,2.0,Female,38.2,0,0,0,0,0,0,1,0,0,0,1,1,1,0,0,0,0,0,0,Feline Immunodeficiency Virus
+Cat,Bengal,4.5,Male,41.0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Rabies
+Horse,Arabian,8.2,Male,38.5,0,0,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,Equine Influenza
+Horse,Thoroughbred,7.0,Female,39.4,1,0,0,1,0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,Strangles
+Horse,Quarter Horse,5.5,Male,38.0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,Equine Herpesvirus
+Horse,Appaloosa,9.3,Female,40.3,1,0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,Equine Encephalomyelitis
+Horse,Morgan,6.7,Male,38.9,0,0,1,0,0,0,1,0,1,0,0,0,1,1,0,0,0,0,0,Tetanus
+Cow,Holstein,5.7,Female,39.3,1,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Bovine Viral Diarrhea
+Cow,Angus,4.0,Male,38.8,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,Bovine Respiratory Disease
+Cow,Jersey,6.2,Female,41.0,1,0,1,0,0,0,1,1,1,1,0,0,0,1,0,0,0,0,0,Foot and Mouth Disease
+Cow,Hereford,3.8,Male,38.4,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,Mastitis
+Cow,Brahman,7.5,Female,39.9,1,0,0,0,0,0,1,1,0,1,0,0,0,0,1,0,0,0,0,Anthrax
+Pig,Yorkshire,1.9,Male,39.8,1,0,1,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,Swine Fever
+Pig,Duroc,2.5,Female,38.7,0,0,1,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Swine Influenza
+Pig,Hampshire,3.2,Male,40.5,1,1,1,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,Porcine Reproductive and Respiratory Syndrome
+Pig,Berkshire,1.5,Female,39.0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,0,0,0,0,Erysipelas
+Pig,Landrace,2.0,Male,38.2,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,Atrophic Rhinitis
+Chicken,Leghorn,0.9,Female,40.2,0,0,0,1,1,0,1,1,0,0,0,0,0,1,0,1,0,0,0,Avian Influenza
+Chicken,Rhode Island Red,1.2,Male,41.1,1,0,1,0,1,0,1,1,0,1,0,0,0,0,0,0,0,0,0,Newcastle Disease
+Chicken,Plymouth Rock,0.8,Female,39.8,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,Infectious Bronchitis
+Chicken,Orpington,1.0,Male,40.8,1,0,1,0,0,0,1,0,0,1,0,0,0,0,1,0,0,0,0,Fowl Cholera
+Chicken,Sussex,0.7,Female,39.5,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,Marek's Disease

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="800" viewBox="0 0 1000 800">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#161b22;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1D4ED8;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#1E40AF;stop-opacity:0.1" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#grad1)" />
+  
+  <!-- Abstract animal silhouettes -->
+  <path d="M200,450 C250,400 300,430 350,400 C400,370 450,380 500,350 C550,320 600,330 650,300 C700,270 750,280 800,250" 
+        stroke="#4B5563" stroke-width="3" fill="none" opacity="0.3"/>
+  
+  <path d="M150,550 C200,530 250,540 300,520 C350,500 400,510 450,490 C500,470 550,480 600,460 C650,440 700,450 750,430" 
+        stroke="#4B5563" stroke-width="3" fill="none" opacity="0.3"/>
+  
+  <!-- Animal paw prints -->
+  <g fill="#4B5563" opacity="0.2" transform="translate(100, 200)">
+    <circle cx="0" cy="0" r="10" />
+    <circle cx="25" cy="-15" r="8" />
+    <circle cx="25" cy="15" r="8" />
+    <circle cx="45" cy="0" r="8" />
+  </g>
+  
+  <g fill="#4B5563" opacity="0.2" transform="translate(400, 300)">
+    <circle cx="0" cy="0" r="10" />
+    <circle cx="25" cy="-15" r="8" />
+    <circle cx="25" cy="15" r="8" />
+    <circle cx="45" cy="0" r="8" />
+  </g>
+  
+  <g fill="#4B5563" opacity="0.2" transform="translate(700, 250)">
+    <circle cx="0" cy="0" r="10" />
+    <circle cx="25" cy="-15" r="8" />
+    <circle cx="25" cy="15" r="8" />
+    <circle cx="45" cy="0" r="8" />
+  </g>
+  
+  <!-- Health crosses -->
+  <g transform="translate(200, 150)">
+    <rect x="-10" y="-30" width="20" height="60" fill="#3B82F6" opacity="0.3" rx="5" />
+    <rect x="-30" y="-10" width="60" height="20" fill="#3B82F6" opacity="0.3" rx="5" />
+  </g>
+  
+  <g transform="translate(800, 400)">
+    <rect x="-10" y="-30" width="20" height="60" fill="#3B82F6" opacity="0.3" rx="5" />
+    <rect x="-30" y="-10" width="60" height="20" fill="#3B82F6" opacity="0.3" rx="5" />
+  </g>
+  
+  <!-- Heartbeat line -->
+  <path d="M0,600 L100,600 L130,550 L160,650 L190,600 L300,600 L330,550 L360,650 L390,600 L500,600 L530,550 L560,650 L590,600 L700,600 L730,550 L760,650 L790,600 L900,600 L930,550 L960,650 L990,600 L1000,600" 
+        stroke="#3B82F6" stroke-width="4" fill="none" opacity="0.3"/>
+  
+  <!-- DNA helix representation -->
+  <path d="M850,100 C870,120 880,130 900,150 C920,170 930,180 950,200" 
+        stroke="#3B82F6" stroke-width="5" fill="none" opacity="0.2"/>
+  
+  <path d="M950,100 C930,120 920,130 900,150 C880,170 870,180 850,200" 
+        stroke="#3B82F6" stroke-width="5" fill="none" opacity="0.2"/>
+  
+  <!-- Small connecting lines -->
+  <line x1="870" y1="110" x2="930" y2="110" stroke="#3B82F6" stroke-width="2" opacity="0.2" />
+  <line x1="880" y1="130" x2="920" y2="130" stroke="#3B82F6" stroke-width="2" opacity="0.2" />
+  <line x1="900" y1="150" x2="900" y2="150" stroke="#3B82F6" stroke-width="2" opacity="0.2" />
+  <line x1="880" y1="170" x2="920" y2="170" stroke="#3B82F6" stroke-width="2" opacity="0.2" />
+  <line x1="870" y1="190" x2="930" y2="190" stroke="#3B82F6" stroke-width="2" opacity="0.2" />
+</svg>
